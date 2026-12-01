@@ -1,9 +1,61 @@
-.navbar{
-  position: relative;
-  padding: 15px 20px;
-  background: rgba(250, 250 ,250, 0.05) ;
-  border-radius: 60px;
-  backdrop-filter: blur(15px);
-  box-shadow: 0 15px 35px rgba(0,0,0,0.5) ;
-  border: 0.5px solid #ccc  ;
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: navy;
+}
+.calculator{
+  width: 330px ;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px whitesmoke;
+}
+.display{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.display input{
+  width: 100%;
+  height: 60px;
+  font-size: 18px;
+  color: black;
+  background: rgb(255, 255, 255);
+  border: 0;
+  outline: 0;
+}
+
+.buttons{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.buttons input{
+  height: 50px;
+  background: rgb(63, 4, 224);
+  padding: 10px;
+  text-align: end;
+  cursor: pointer;
+  color: white;
+  text-align: center;
+  border: 0;
+  outline: 0;
+  font-size: 20px;
+  border-radius: 30px;
+}
+.buttons input:active{
+  background: darkblue;
+  cursor: pointer;
+  
 }
